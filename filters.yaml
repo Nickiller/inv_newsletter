@@ -140,7 +140,7 @@ summarization:
   model: "claude-opus-4-7"
   max_tokens: 32000
   output_dir: "./output/daily"
-  lark_folder_token: "VnpGfdTuylfRcJdFmGkct1Q1nqg"  # 飞书目标文件夹
+  lark_folder_token: "QC7bfCs9ilozdcd9YRfcisHfnDg"  # 飞书目标文件夹（新账号 张晓阳 的 "Daily Digest"，2026-12-18 建；旧账号文件夹 VnpGfdTuylfRcJdFmGkct1Q1nqg）
   # 日报生成后自动同步到 wiki（Obsidian vault，经 OneDrive 云同步；拷 .md + {date}/ 图片目录）
   # 留空或删除此行即可关闭同步
   wiki_sync_dir: "~/Code/Claude_Workspace/wiki_kb/wiki/raw/0_daily"
